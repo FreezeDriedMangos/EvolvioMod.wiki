@@ -1,5 +1,9 @@
 Actual guides to come soon. The [javadocs](https://claydigiorgio.github.io/EvolvioMod/) for this project are available now though.
 
+## How do I develop a mod?
+
+Create a new top-level package and write implementations of any of the modAPI interfaces you choose. Once you compile your code, others can install your mod simply by dropping a folder with your .class files into the "mods/" folder.
+
 ## FAQs
 
 **My mod breaks things?**
