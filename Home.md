@@ -14,4 +14,4 @@ Evolv.io is a simulation program attempting to create creatures that interact wi
 
 ## [I want to develop a mod for the program!](https://github.com/ClayDiGiorgio/EvolvioMod/wiki/Developer's-Guide)
 
-### [Show me the documentation!] (https://github.com/ClayDiGiorgio/EvolvioMod/wiki/doc/overview-summary.html)
+### [Show me the documentation!] (https://github.com/ClayDiGiorgio/EvolvioMod/wiki/doc/)
