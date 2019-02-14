@@ -8,6 +8,8 @@ Hello and welcome to the newest version of Evolv.io, Evolv.io Mod! Evolv.io is a
 
 ### What is Evolv.io?
 
-## I want to use the program!  
+Evolv.io is a simulation program attempting to create creatures that interact with their environment in interesting ways. The most ambitious goal of this project is to create some small form of artificial life.
+
+## Show me how to use the program!  
 
 ## I want to develop a mod for the program!
