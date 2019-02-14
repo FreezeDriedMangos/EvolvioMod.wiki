@@ -1,4 +1,4 @@
-Actual guides to come soon. The javadocs for this project are available now though.
+Actual guides to come soon. The (javadocs)[https://claydigiorgio.github.io/EvolvioMod/] for this project are available now though.
 
 ## FAQs
 
