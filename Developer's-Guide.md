@@ -8,7 +8,7 @@ Create a new top-level package and write implementations of any of the modAPI in
 
 **My mod breaks things?**
 
-Make sure that all of the classes in your mod that implement a modAPI interface have a default (no parameter) constructor. The ModLoader relies on the assumption that all mod files implementations of modAPI interfaces have a default constructor.
+Make sure that all of the classes in your mod that implement a modAPI interface have a default (no parameter) constructor. The ModLoader relies on the assumption that all implementations of modAPI interfaces have a default constructor.
 
 ## Notes
 
