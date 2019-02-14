@@ -1,4 +1,4 @@
-More in-depth guides to come soon.
+Actual guides to come soon. The javadocs for this project are available now though.
 
 
 ## Notes
