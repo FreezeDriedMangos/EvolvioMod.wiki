@@ -14,9 +14,15 @@ Evolv.io is a simulation program attempting to create creatures that interact wi
 
 The world of Evolvio consists of two parts: the world "board" and the circular creatures.
 
-### World
+### World Board
+
+The world is made up of a grid of tiles. Every tile has the same set of attributes, though each tile may have different values for each attribute. For example, if I load the Fertility file from the Evolvio Original mod, every tile will have the "Fertility" attribute. However, every tile will have a different level of fertility.
 
 ### Creatures
+
+Creatures have attributes as well, and they work the same way as tile attributes. Creatures also each have their own brain. The brain's inputs are determined by the CreaturePeripheral files you have loaded. The CreaturePeripheral interface serves to allow users to create new sensory organs for the creatures. The brain's required outputs are determined by the CreatureAction files you have loaded.
+
+Every game tic, the creatures' brains are updated, allowing them to set new values for their required outputs and account for the new values of their inputs.
 
 ## UI
 
