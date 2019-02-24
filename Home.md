@@ -10,6 +10,30 @@ Hello and welcome to the newest version of Evolv.io, Evolv.io Mod! Evolv.io is a
 
 Evolv.io is a simulation program attempting to create creatures that interact with their environment in interesting ways. The most ambitious goal of this project is to create some small form of artificial life.
 
+## Simulation Overview
+
+The world of Evolvio consists of two parts: the world "board" and the circular creatures.
+
+### World
+
+### Creatures
+
+## UI
+
+There are two main UI views: the main view and the creature view. In both views, the left half of the screen is always occupied by a view of the world board. 
+
+### Main View
+
+In the main view, there are three unique features: the creature ranking, the button pad, and the population graph. 
+
+Common to both views are the calendar, population counter, and temperature bar. The calendar displays the year and season. The min and max temperature can be changed by clicking and dragging on the white bar on the temperature bar.
+
+### Creature View
+
+The creature view is accessed by clicking on a creature in the ranking list or by clicking on a creature in the world board view. In this view, the left hand of the UI shows a list of the creature's attributes, including core details like name and energy, along with the names and values of any `CreatureAttribute`s added via mods.
+
+In between this list and the temperature bar is a visual representation of the creature's brain.  
+
 ## [Show me how to use the program!](https://github.com/ClayDiGiorgio/EvolvioMod/wiki/User's-Guide) 
 
 ## [I want to develop a mod for the program!](https://github.com/ClayDiGiorgio/EvolvioMod/wiki/Developer's-Guide)
